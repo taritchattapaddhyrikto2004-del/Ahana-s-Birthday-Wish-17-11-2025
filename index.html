@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Birthday Wish</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #4b0082, #000000);
+        color: white;
+        text-align: center;
+        padding: 40px;
+        overflow-x: hidden;
+    }
+
+    h1 {
+        font-size: 40px;
+        animation: fadeIn 2s ease-in-out;
+    }
+
+    .btn {
+        margin-top: 25px;
+        padding: 15px 30px;
+        font-size: 20px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        background: #d400ff;
+        color: white;
+        font-weight: bold;
+        box-shadow: 0 0 15px #d400ff;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        transform: scale(1.1);
+        box-shadow: 0 0 25px #ff00ff;
+    }
+
+    .section {
+        display: none;
+        margin-top: 30px;
+        font-size: 20px;
+        line-height: 1.8;
+        animation: fadeIn 1.5s ease-in-out;
+        white-space: pre-line;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+
+    .final-message {
+        font-size: 22px;
+        margin-top: 20px;
+        color: #ffb3ff;
+        font-weight: bold;
+    }
+
+    .footer {
+        margin-top: 40px;
+        font-size: 14px;
+        color: #c28bff;
+    }
+</style>
+</head>
+<body>
+
+<h1>শুভ জন্মদিন ম্যাডাম</h1>
+
+<button class="btn" onclick="showSection('wish')">Click here to see the full wish</button>
+
+<div id="wish" class="section">
+I Hope you're doing well in your life,
+দিনটা বিশেষ এক দিন আমার জন্য, কেনো বিশেষ সেটা হয়তো তুমিও জানো..
+This is the day when we became so close & used to enjoy every second of our life.
+
+তোমার জীবনের সকল চাওয়া-পাওয়া পূরণ হোক,
+সফলতার চূড়ান্ত শিকরে পৌছাও – ভগবানের নিকট এই প্রার্থনা করি।
+
+<button class="btn" onclick="showSection('three')">3 things I want to tell you</button>
+</div>
+
+<div id="three" class="section">
+"I was there always with you"
+"I'm here with you"
+"I'll be there always with you"
+
+"No matter what happens to my life, I will be always your constant"
+
+<button class="btn" onclick="showSection('last')">The Last Message</button>
+</div>
+
+<div id="last" class="section">
+"I love u Tilottoma's mamuni"
+"I Miss you every second of my life"
+"I miss your existence"
+"Happiest birthday to you"
+
+Take purple love from your man💜
+
+<div class="final-message">Your full message has been opened ✔</div>
+
+<div class="footer">
+Regards,<br>
+Tarit Chattapaddhy Rikto<br>
+(This website had been developed for 2 months)
+</div>
+</div>
+
+<script>
+function showSection(id) {
+    document.getElementById(id).style.display = 'block';
+    window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+}
+</script>
+
+</body>
+</html>
